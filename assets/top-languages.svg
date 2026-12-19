@@ -2,28 +2,28 @@
 <rect x="0.5" y="0.5" width="399" height="164" rx="4.5" fill="#fffefe" stroke="#e4e2e2"/>
 <text x="25" y="35" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="16" font-weight="600" fill="#2f80ed">Most Used Languages</text>
 <g><rect x="25.0" y="48" width="350" height="8" rx="4" fill="#f0f0f0"/></g>
-<rect x="25.00" y="48" width="195.73" height="8" fill="#3572A5"/>
-<rect x="220.73" y="48" width="66.76" height="8" fill="#f1e05a"/>
-<rect x="287.49" y="48" width="56.70" height="8" fill="#DA5B0B"/>
-<rect x="344.19" y="48" width="23.88" height="8" fill="#00B4AB"/>
-<rect x="368.07" y="48" width="4.51" height="8" fill="#41b883"/>
-<rect x="372.58" y="48" width="2.42" height="8" fill="#b07219"/>
+<rect x="25.00" y="48" width="196.50" height="8" fill="#3572A5"/>
+<rect x="221.50" y="48" width="66.43" height="8" fill="#f1e05a"/>
+<rect x="287.93" y="48" width="56.42" height="8" fill="#DA5B0B"/>
+<rect x="344.35" y="48" width="23.76" height="8" fill="#00B4AB"/>
+<rect x="368.11" y="48" width="4.48" height="8" fill="#41b883"/>
+<rect x="372.59" y="48" width="2.41" height="8" fill="#b07219"/>
 <rect x="25" y="48" width="350" height="8" rx="4" fill="none" stroke="#e4e2e2" stroke-opacity="0.4"/>
 <circle cx="30" cy="84" r="5" fill="#3572A5"/>
 <text x="43" y="88" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">Python</text>
-<text x="200" y="88" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">55.18%</text>
+<text x="200" y="88" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">55.40%</text>
 <circle cx="220" cy="84" r="5" fill="#f1e05a"/>
 <text x="233" y="88" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">JavaScript</text>
-<text x="390" y="88" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">18.82%</text>
+<text x="390" y="88" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">18.73%</text>
 <circle cx="30" cy="109" r="5" fill="#DA5B0B"/>
 <text x="43" y="113" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">Jupyter Notebook</text>
-<text x="200" y="113" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">15.99%</text>
+<text x="200" y="113" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">15.91%</text>
 <circle cx="220" cy="109" r="5" fill="#00B4AB"/>
 <text x="233" y="113" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">Dart</text>
-<text x="390" y="113" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">6.73%</text>
+<text x="390" y="113" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">6.70%</text>
 <circle cx="30" cy="134" r="5" fill="#41b883"/>
 <text x="43" y="138" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">Vue</text>
-<text x="200" y="138" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">1.27%</text>
+<text x="200" y="138" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">1.26%</text>
 <circle cx="220" cy="134" r="5" fill="#b07219"/>
 <text x="233" y="138" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">Java</text>
 <text x="390" y="138" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#434d58">0.68%</text>
